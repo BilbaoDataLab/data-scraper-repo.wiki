@@ -1,0 +1,6 @@
+Los datos que estamos intentando convertir a formato abierto y manejable (r, archivo de texto plano, etc) son los contenidos en el archivo `.sav` (Archivo https://en.wikipedia.org/wiki/PSPP) de cualquiera de los barómetros del CIS ([ejemplo de barómetro, enero 2018](http://www.cis.es/cis/opencm/ES/1_encuestas/estudios/ver.jsp?estudio=14381)).
+
+## R
+
+Se puede usar la librería Foreign de R para leer u narchivo .sav.
+Ejemplos: https://datascienceplus.com/get-your-data-into-r/
