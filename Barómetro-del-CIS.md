@@ -4,3 +4,11 @@ Los datos que estamos intentando convertir a formato abierto y manejable (r, arc
 
 Se puede usar la librería Foreign de R para leer u narchivo .sav.
 Ejemplos: https://datascienceplus.com/get-your-data-into-r/
+
+Para leer un archivo .sav con R
+
+``install.packages("foreign")``
+
+``library(foreign)``
+
+``df <- read.spss("DA3203.sav", use.value.label=TRUE, to.data.frame=TRUE)``
