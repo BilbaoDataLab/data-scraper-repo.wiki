@@ -44,7 +44,7 @@ Según se especifica cuando los descargas:
 
 Así que no podemos hacer un repositorio público de sus datos re-abiertos ¿pero sí publicar las instrucciones de cómo hacer eso en tu ordenador local?
 
-## Calcula el porcetaje de usuarios que contesta tal o cual pregunta
+## Calcula el porcentaje de usuarios que contesta tal o cual pregunta
 
 Esta página del CIS muestra el porcentaje de usuarios que respondieron cierto tema a la pregunta de los "Tres problemas principales que existen actualmente en España": http://www.cis.es/cis/export/sites/default/-Archivos/Indicadores/documentos_html/TresProblemas.html
 
