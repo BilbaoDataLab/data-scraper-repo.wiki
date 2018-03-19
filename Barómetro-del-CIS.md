@@ -36,6 +36,16 @@ La educación: 1
 
 # Otros / Cajón de sastre
 
+# Licencia de uso de los datos del CIS
+
+Según se especifica cuando los descargas:
+
+> "Los datos que se van a descargar se encuentran sometidos a los derechos de Copyright del CIS que, sin perjuicio de las excepciones en la legislación vigente, no podrán ser reproducidos o transmitidos, total o parcialmente, en ninguna forma ni por ningún medio electrónico, mecánico o de otro tipo, no podrá hacerse uso comercial de los datos suministrados, ni cederlos a terceros por cualesquiera procedimientos de difusión, sin la autorización expresa y escrita del CIS. Además el usuario tiene obligación de indicar el origen de los datos cuando haga uso público de ellos en cualquier forma".
+
+Así que no podemos hacer un repositorio público de sus datos re-abiertos ¿pero sí publicar las instrucciones de cómo hacer eso en tu ordenador local?
+
+## Calcula el porcetaje de usuarios que contesta tal o cual pregunta
+
 Esta página del CIS muestra el porcentaje de usuarios que respondieron cierto tema a la pregunta de los "Tres problemas principales que existen actualmente en España": http://www.cis.es/cis/export/sites/default/-Archivos/Indicadores/documentos_html/TresProblemas.html
 
 En el barómetro de enero 2018, el 6,8% de encuestados que respondieron "La educación" en una de sus tres respuestas se calcularía así con R:
