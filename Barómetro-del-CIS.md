@@ -7,8 +7,27 @@ Ejemplos: https://datascienceplus.com/get-your-data-into-r/
 
 Para leer un archivo .sav con R
 
-``install.packages("foreign")``
+```
+install.packages("foreign")
+library(foreign)
+df <- read.spss("DA3203.sav", use.value.label=TRUE, to.data.frame=TRUE)
+```
 
-``library(foreign)``
+# Otros / Cajón de sastre
 
-``df <- read.spss("DA3203.sav", use.value.label=TRUE, to.data.frame=TRUE)``
+Esta página del CIS muestra el porcentaje de usuarios que respondieron cierto tema a la pregunta de los "Tres problemas principales que existen actualmente en España": http://www.cis.es/cis/export/sites/default/-Archivos/Indicadores/documentos_html/TresProblemas.html
+
+En el barómetro de enero 2018, el 6,8% de encuestados que respondieron "La educación" en una de sus tres respuestas se calcularía así con R:
+
+```
+(nrow(df[df$P701=="La educación",]) +    # total de encuestados responden en primer lugar "La educación"
+    nrow(df[df$P702=="La educación",]) + # total en 2º lugar
+    nrow(df[df$P703=="La educación",])   # total en tercer lugar
+) / nrow(df)*100                          # dividido por el total de encuestados
+```
+
+El resultado es:
+
+`[1] 6.822769`
+
+
