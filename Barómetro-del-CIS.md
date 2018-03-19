@@ -12,15 +12,15 @@ install.packages("foreign")
 library(foreign)
 df <- read.spss("DA3203.sav", use.value.label=TRUE, to.data.frame=TRUE)
 ```
-### ¿Cómolos analizar los encuestados de una sola comunidad autónoma?
+### ¿Cómo segmentar las respuestas por comunidad autónoma?
 
-Creamos un data frame con los etiquetados en la variable comunidad autónoma (CCAA) como 
+Creamos un data frame con los etiquetados en la variable comunidad autónoma (CCAA), por ejemplo:
 
 ```
 euskadi <- df[df$CCAA=="País Vasco",]
 ```
 
-Para ver cuántas personas contestaron en primer lugar a la pregunta de los "Tres problemas principales que existen actualmente en España" podemos usar `table` y la variable P701:
+Para ver cuántas personas contestaron en primer lugar qué problemas a la pregunta de los "Tres problemas principales que existen actualmente en España" podemos usar `table` y la variable `P701`:
 
 `table(euskadi$P701)`
 
@@ -31,11 +31,6 @@ La corrupción y el fraude: 21
 ...
 La educación: 1
 ```
-
-
-
-
-
 
 
 
