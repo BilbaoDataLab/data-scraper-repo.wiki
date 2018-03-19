@@ -36,7 +36,7 @@ La educación: 1
 
 # Otros / Cajón de sastre
 
-# Licencia de uso de los datos del CIS
+## Licencia de uso de los datos del CIS
 
 Según se especifica cuando los descargas:
 
